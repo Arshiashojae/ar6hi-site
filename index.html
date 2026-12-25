@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ar6hi — terminal</title>
+<meta name="description" content="Arshia — personal terminal page">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;background:#050807;color:#33ff66;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;display:grid;place-items:center;padding:20px;background-image:radial-gradient(circle at 50% 0%,rgba(51,255,102,.12),transparent 55%)}
+  .term{width:min(860px,100%);border:1px solid #1f7a3a;border-radius:14px;background:rgba(0,0,0,.88);box-shadow:0 0 40px rgba(51,255,102,.18),inset 0 0 60px rgba(51,255,102,.04);overflow:hidden}
+  .bar{display:flex;align-items:center;gap:8px;padding:12px 16px;border-bottom:1px solid #144d26;background:#0a120d;direction:ltr}
+  .dot{width:12px;height:12px;border-radius:50%}
+  .r{background:#ff5f57}.y{background:#febc2e}.g{background:#28c840}
+  .title{margin-inline-start:8px;color:#9be7ae;font-size:14px}
+  .body{padding:26px 24px 30px;line-height:1.9;font-size:17px}
+  .prompt{color:#7CFC98}.cmd{color:#eaffef}.out{color:#b7ffc7}
+  h1{margin:14px 0 4px;font-size:clamp(38px,8vw,72px);letter-spacing:2px;color:#33ff66;text-shadow:0 0 18px rgba(51,255,102,.55);direction:ltr;text-align:left}
+  .sub{color:#d7ffe0;margin:0 0 18px}
+  .cursor{display:inline-block;width:10px;height:1.1em;background:#33ff66;vertical-align:-2px;animation:blink 1s steps(1) infinite}
+  @keyframes blink{50%{opacity:0}}
+  a{color:#7CFC98}
+  .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px;direction:ltr}
+  .links a{border:1px solid #1f7a3a;border-radius:8px;padding:8px 14px;text-decoration:none;background:rgba(51,255,102,.06)}
+  .links a:hover{background:rgba(51,255,102,.16)}
+  footer{margin-top:26px;color:#5da873;font-size:14px}
+</style>
+</head>
+<body>
+  <main class="term">
+    <div class="bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="title">ar6hi@runs-on: ~</span></div>
+    <div class="body">
+      <div dir="ltr"><span class="prompt">ar6hi@runs-on:~$</span> <span class="cmd">whoami</span></div>
+      <h1>AR6HI</h1>
+      <p class="sub">سلام! من ارشیا هستم. 👋</p>
+      <div dir="ltr"><span class="prompt">ar6hi@runs-on:~$</span> <span class="cmd">cat about.txt</span></div>
+      <p class="out" id="about">متن این بخش رو بعداً با هم کامل می‌کنیم.</p>
+      <div dir="ltr"><span class="prompt">ar6hi@runs-on:~$</span> <span class="cursor"></span></div>
+      <nav class="links">
+        <a href="https://github.com/Arshiashojae" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+      <footer>© ar6hi.runs-on.dev</footer>
+    </div>
+  </main>
+</body>
+</html>
