@@ -1,40 +1,21 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AR6HI</title>
-<meta name="description" content="AR6HI">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
-<style>
-  *{box-sizing:border-box}
-  body{margin:0;min-height:100vh;background:#000;color:#00ff41;font-family:'Share Tech Mono',ui-monospace,monospace;display:grid;place-items:center;padding:20px;overflow:hidden}
-  body::before{content:"";position:fixed;inset:0;background:repeating-linear-gradient(0deg,rgba(0,255,65,.035) 0 1px,transparent 1px 3px);pointer-events:none}
-  body::after{content:"010101 110010 001011 101100 010110 111000 001101 100101";position:fixed;inset:auto 0 12px 0;text-align:center;color:rgba(0,255,65,.14);letter-spacing:6px;font-size:13px;white-space:nowrap}
-  .term{position:relative;width:min(860px,100%);border:1px solid #00ff41;border-radius:10px;background:#000;box-shadow:0 0 35px rgba(0,255,65,.35),inset 0 0 70px rgba(0,255,65,.05);overflow:hidden}
-  .bar{display:flex;align-items:center;gap:8px;padding:12px 16px;border-bottom:1px solid rgba(0,255,65,.5);background:#000}
-  .dot{width:12px;height:12px;border-radius:50%;background:#000;border:1px solid #00ff41}
-  .title{margin-left:8px;color:#00ff41;font-size:14px;letter-spacing:2px}
-  .body{padding:34px 28px 40px;line-height:1.9}
-  .prompt{color:#00ff41}.cmd{color:#d9ffe2}
-  h1{margin:18px 0 8px;font-family:'Orbitron',sans-serif;font-weight:900;font-size:clamp(52px,11vw,104px);letter-spacing:10px;color:#00ff41;text-shadow:0 0 8px #00ff41,0 0 28px rgba(0,255,65,.8),3px 0 #ff003c,-3px 0 #00e5ff}
-  .tg{display:inline-block;margin-top:24px;border:1px solid #00ff41;padding:14px 22px;color:#00ff41;text-decoration:none;font-family:'Orbitron',sans-serif;font-weight:700;letter-spacing:3px;background:#000;box-shadow:0 0 18px rgba(0,255,65,.35)}
-  .tg:hover{background:#00ff41;color:#000}
-  .cursor{display:inline-block;width:10px;height:1.1em;background:#00ff41;vertical-align:-2px;animation:blink 1s steps(1) infinite}
-  @keyframes blink{50%{opacity:0}}
-</style>
-</head>
-<body>
-  <main class="term">
-    <div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="title">root@ar6hi:~</span></div>
-    <div class="body">
-      <div><span class="prompt">root@ar6hi:~$</span> <span class="cmd">whoami</span></div>
-      <h1>AR6HI</h1>
-      <div><span class="prompt">root@ar6hi:~$</span> <span class="cmd">./connect --telegram</span></div>
-      <a class="tg" href="https://t.me/ar6hi" target="_blank" rel="noopener">@ar6hi</a>
-      <div style="margin-top:28px"><span class="prompt">root@ar6hi:~$</span> <span class="cursor"></span></div>
-    </div>
-  </main>
-</body>
-</html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AR6HI</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<style>*{margin:0;box-sizing:border-box}body{min-height:100vh;background:#0a0a0a;color:#fff;font-family:'Share Tech Mono',monospace;display:grid;place-items:center;overflow:hidden}
+.grid{position:fixed;inset:0;background:linear-gradient(#ccff0012 1px,transparent 1px),linear-gradient(90deg,#ccff0012 1px,transparent 1px);background-size:44px 44px}
+.glow{position:fixed;width:70vmin;height:70vmin;border-radius:50%;background:#ccff00;opacity:.16;filter:blur(120px);top:-20vmin;right:-15vmin}
+main{position:relative;text-align:left;padding:32px;max-width:900px;width:100%}
+.tag{display:inline-block;color:#0a0a0a;background:#ccff00;padding:6px 14px;font-size:13px;letter-spacing:3px;font-weight:bold}
+.term{color:#ccff00;margin-top:26px;font-size:15px;letter-spacing:2px}
+h1{font-family:Orbitron;font-size:clamp(72px,17vw,170px);font-weight:900;line-height:.95;color:#fff}
+h1 span{color:#ccff00}
+.line{height:3px;background:#ccff00;width:180px;margin:26px 0}
+a{display:inline-block;padding:16px 36px;background:#ccff00;color:#0a0a0a;text-decoration:none;font-size:22px;font-weight:bold;border-radius:6px}
+a:hover{background:#fff}
+.cursor{display:inline-block;width:10px;height:18px;background:#ccff00;vertical-align:-3px;animation:b 1s steps(1) infinite}
+@keyframes b{50%{opacity:0}}
+</style></head><body><div class="grid"></div><div class="glow"></div><main>
+<div class="tag">ONLINE</div>
+<div class="term">root@ar6hi:~ <span class="cursor"></span></div>
+<h1>AR<span>6</span>HI</h1><div class="line"></div>
+<a href="https://t.me/ar6hi">@ar6hi</a>
+</main></body></html>
