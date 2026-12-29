@@ -1,21 +1,56 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AR6HI</title>
 <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
-<style>*{margin:0;box-sizing:border-box}body{min-height:100vh;background:#0a0a0a;color:#fff;font-family:'Share Tech Mono',monospace;display:grid;place-items:center;overflow:hidden}
-.grid{position:fixed;inset:0;background:linear-gradient(#ccff0012 1px,transparent 1px),linear-gradient(90deg,#ccff0012 1px,transparent 1px);background-size:44px 44px}
-.glow{position:fixed;width:70vmin;height:70vmin;border-radius:50%;background:#ccff00;opacity:.16;filter:blur(120px);top:-20vmin;right:-15vmin}
-main{position:relative;text-align:left;padding:32px;max-width:900px;width:100%}
-.tag{display:inline-block;color:#0a0a0a;background:#ccff00;padding:6px 14px;font-size:13px;letter-spacing:3px;font-weight:bold}
-.term{color:#ccff00;margin-top:26px;font-size:15px;letter-spacing:2px}
-h1{font-family:Orbitron;font-size:clamp(72px,17vw,170px);font-weight:900;line-height:.95;color:#fff}
-h1 span{color:#ccff00}
-.line{height:3px;background:#ccff00;width:180px;margin:26px 0}
-a{display:inline-block;padding:16px 36px;background:#ccff00;color:#0a0a0a;text-decoration:none;font-size:22px;font-weight:bold;border-radius:6px}
-a:hover{background:#fff}
-.cursor{display:inline-block;width:10px;height:18px;background:#ccff00;vertical-align:-3px;animation:b 1s steps(1) infinite}
-@keyframes b{50%{opacity:0}}
-</style></head><body><div class="grid"></div><div class="glow"></div><main>
+<style>*{margin:0;box-sizing:border-box}html{scroll-behavior:smooth}body{background:#000;color:#fff;font-family:'Share Tech Mono',monospace}
+.hero{min-height:100vh;display:grid;place-items:center;text-align:center;padding:32px;background:#000}
+.tag{display:inline-block;color:#000;background:#fff;padding:6px 14px;font-size:13px;letter-spacing:3px;font-weight:bold}
+.term{color:#fff;margin-top:26px;font-size:15px;letter-spacing:2px;opacity:.8}
+h1{font-family:Orbitron;font-size:clamp(72px,17vw,170px);font-weight:900;line-height:.95}
+.line{height:3px;background:#fff;width:180px;margin:26px auto}
+a.btn{display:inline-block;padding:16px 36px;background:#fff;color:#000;text-decoration:none;font-size:22px;font-weight:bold;border-radius:6px}
+.scroll{margin-top:48px;font-size:13px;letter-spacing:3px;opacity:.6;animation:b 1.6s infinite}
+@keyframes b{50%{opacity:.2}}
+.code{position:relative;padding:90px 24px;overflow:hidden;background:#0d1117}
+.code-bg{position:absolute;inset:0;font-size:13px;line-height:1.7;color:#7ee787;opacity:.28;white-space:pre;overflow:hidden;pointer-events:none}
+.code-bg .k{color:#ff7b72}.code-bg .s{color:#a5d6ff}.code-bg .f{color:#d2a8ff}.code-bg .n{color:#79c0ff}
+.wrap{position:relative;max-width:900px;margin:auto}
+h2{font-family:Orbitron;font-size:clamp(34px,7vw,58px);margin-bottom:14px}
+.sub{color:#c9d1d9;margin-bottom:44px;font-size:17px;line-height:1.8}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:rgba(13,17,23,.88);border:1px solid #30363d;border-radius:10px;padding:26px}
+.card h3{color:#7ee787;font-size:20px;margin-bottom:10px}
+.card p{color:#c9d1d9;line-height:1.7;font-size:15px}
+footer{padding:60px 24px;text-align:center;background:#000}
+footer a{color:#fff;font-size:20px}
+</style></head><body>
+<section class="hero"><div>
 <div class="tag">ONLINE</div>
-<div class="term">root@ar6hi:~ <span class="cursor"></span></div>
-<h1>AR<span>6</span>HI</h1><div class="line"></div>
-<a href="https://t.me/ar6hi">@ar6hi</a>
-</main></body></html>
+<div class="term">root@ar6hi:~</div>
+<h1>AR6HI</h1><div class="line"></div>
+<a class="btn" href="https://t.me/ar6hi">@ar6hi</a>
+<div class="scroll">SCROLL DOWN ↓</div>
+</div></section>
+<section class="code">
+<div class="code-bg"><span class="k">const</span> ar6hi = { skills: [<span class="s">"code"</span>, <span class="s">"design"</span>, <span class="s">"ai"</span>] };
+<span class="k">function</span> <span class="f">build</span>(idea) { <span class="k">return</span> idea.<span class="f">ship</span>(); }
+<span class="k">if</span> (window.localStorage) { retrieve(<span class="s">"ar6hi"</span>); }
+document.<span class="f">createElement</span>(<span class="s">"script"</span>).async = <span class="n">true</span>;
+<span class="k">const</span> src = location.protocol + <span class="s">"//cdn.ar6hi.dev/app.js"</span>;
+<span class="k">for</span> (<span class="k">let</span> i = <span class="n">0</span>; i &lt; skills.length; i++) console.<span class="f">log</span>(skills[i]);
+<span class="k">async function</span> <span class="f">deploy</span>() { <span class="k">await</span> build(<span class="s">"website"</span>); }
+exports.<span class="f">push</span>(arguments); <span class="k">return</span> <span class="n">undefined</span>;</div>
+<div class="wrap">
+<h2>ABOUT ME</h2>
+<p class="sub">I'm Arshia — I build things on the internet. Code, design and AI, from idea to a live website.</p>
+<div class="grid">
+<div class="card"><h3>&lt;/&gt; Programming</h3><p>Websites, tools and automation. Clean code that actually ships.</p></div>
+<div class="card"><h3>Photoshop</h3><p>Photo editing, graphics and visual design with an eye for detail.</p></div>
+<div class="card"><h3>Artificial Intelligence</h3><p>AI tools, prompts and workflows that make work faster and smarter.</p></div>
+<div class="card"><h3>Internet Work</h3><p>Servers, domains, hosting and everything that keeps a site online.</p></div>
+<div class="card"><h3>Website Design</h3><p>Dark, fast, modern websites — designed and built end to end.</p></div>
+<div class="card"><h3>UI / UX</h3><p>Interfaces that look sharp and feel simple to use.</p></div>
+<div class="card"><h3>Automation &amp; Bots</h3><p>Bots and scripts that do the boring work automatically.</p></div>
+<div class="card"><h3>Video &amp; Content</h3><p>Editing, thumbnails and content for social media.</p></div>
+</div>
+</div></section>
+<footer><a href="https://t.me/ar6hi">@ar6hi</a></footer>
+</body></html>
