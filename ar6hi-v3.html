@@ -1,0 +1,84 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AR6HI</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<style>
+*{margin:0;box-sizing:border-box}html{scroll-behavior:smooth}body{background:#000;color:#fff;font-family:'Share Tech Mono',monospace;overflow-x:hidden}
+#bar{position:fixed;top:0;left:0;height:3px;background:#fff;width:0;z-index:99}
+.hero{min-height:100vh;display:grid;place-items:center;text-align:center;padding:32px;position:relative;background:radial-gradient(60vmin 60vmin at 50% 40%,#ffffff14,transparent),#000}
+.tag{display:inline-block;color:#000;background:#fff;padding:6px 14px;font-size:13px;letter-spacing:3px;font-weight:bold}
+.term{margin-top:26px;font-size:15px;letter-spacing:2px;opacity:.85}
+.cursor{display:inline-block;width:9px;height:17px;background:#fff;vertical-align:-3px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+h1{font-family:Orbitron;font-size:clamp(72px,17vw,180px);font-weight:900;line-height:.95;letter-spacing:2px}
+.line{height:3px;background:#fff;width:180px;margin:26px auto}
+a.btn{display:inline-block;padding:16px 38px;background:#fff;color:#000;text-decoration:none;font-size:22px;font-weight:bold;border-radius:6px;transition:.25s}
+a.btn:hover{transform:translateY(-3px);box-shadow:0 14px 40px #ffffff33}
+.scroll{margin-top:52px;font-size:13px;letter-spacing:4px;opacity:.6;animation:b 1.6s infinite}
+@keyframes b{50%{opacity:.15;transform:translateY(6px)}}
+.marquee{border-top:1px solid #222;border-bottom:1px solid #222;padding:16px 0;overflow:hidden;white-space:nowrap;background:#050505}
+.marquee div{display:inline-block;animation:m 22s linear infinite;font-family:Orbitron;font-size:20px;letter-spacing:3px}
+@keyframes m{to{transform:translateX(-50%)}}
+.code{position:relative;padding:110px 24px;overflow:hidden;background:#0d1117}
+.code-bg{position:absolute;inset:-10% 0;font-size:13px;line-height:1.75;color:#7ee787;opacity:.26;white-space:pre;overflow:hidden;pointer-events:none}
+.k{color:#ff7b72}.s{color:#a5d6ff}.f{color:#d2a8ff}.n{color:#79c0ff}
+.wrap{position:relative;max-width:960px;margin:auto}
+h2{font-family:Orbitron;font-size:clamp(36px,7vw,62px);margin-bottom:16px}
+.sub{color:#c9d1d9;margin-bottom:48px;font-size:18px;line-height:1.85;max-width:700px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.card{background:rgba(13,17,23,.9);border:1px solid #30363d;border-radius:12px;padding:28px;transition:.3s}
+.card:hover{transform:translateY(-6px);border-color:#7ee787;box-shadow:0 18px 44px #00000088}
+.card h3{color:#7ee787;font-size:20px;margin-bottom:12px}
+.card p{color:#c9d1d9;line-height:1.75;font-size:15px}
+.meter{height:6px;background:#21262d;border-radius:99px;margin-top:18px;overflow:hidden}
+.meter i{display:block;height:100%;width:0;background:#7ee787;border-radius:99px;transition:width 1.4s ease}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:18px;margin-top:56px;text-align:center}
+.stat{background:rgba(13,17,23,.9);border:1px solid #30363d;border-radius:12px;padding:28px 12px}
+.stat b{font-family:Orbitron;font-size:40px;display:block}
+.stat span{color:#8b949e;font-size:13px;letter-spacing:2px}
+.reveal{opacity:0;transform:translateY(36px);transition:opacity .8s ease,transform .8s ease}
+.reveal.on{opacity:1;transform:none}
+footer{padding:80px 24px;text-align:center;background:#000}
+footer h2{margin-bottom:26px}
+footer a{color:#fff;font-size:22px}
+</style></head><body>
+<div id="bar"></div>
+<section class="hero"><div>
+<div class="tag">ONLINE</div>
+<div class="term">root@ar6hi:~ <span id="typed"></span><span class="cursor"></span></div>
+<h1>AR6HI</h1><div class="line"></div>
+<a class="btn" href="https://t.me/ar6hi">@ar6hi</a>
+<div class="scroll">SCROLL DOWN ↓</div>
+</div></section>
+<div class="marquee"><div>PROGRAMMING ✦ PHOTOSHOP ✦ AI ✦ WEB DESIGN ✦ AUTOMATION ✦ UI/UX ✦ PROGRAMMING ✦ PHOTOSHOP ✦ AI ✦ WEB DESIGN ✦ AUTOMATION ✦ UI/UX ✦&nbsp;</div></div>
+<section class="code">
+<div class="code-bg" id="bg"></div>
+<div class="wrap">
+<h2 class="reveal">ABOUT ME</h2>
+<p class="sub reveal">I'm Arshia — I build things on the internet. Code, design and AI, from the first idea to a live website people actually use.</p>
+<div class="grid">
+<div class="card reveal"><h3>&lt;/&gt; Programming</h3><p>Websites, tools and automation. Clean code that actually ships.</p><div class="meter"><i data-w="92"></i></div></div>
+<div class="card reveal"><h3>Photoshop</h3><p>Photo editing, graphics and visual design with an eye for detail.</p><div class="meter"><i data-w="88"></i></div></div>
+<div class="card reveal"><h3>Artificial Intelligence</h3><p>AI tools, prompts and workflows that make work faster and smarter.</p><div class="meter"><i data-w="95"></i></div></div>
+<div class="card reveal"><h3>Internet Work</h3><p>Servers, domains, hosting and everything that keeps a site online.</p><div class="meter"><i data-w="90"></i></div></div>
+<div class="card reveal"><h3>Website Design</h3><p>Dark, fast, modern websites — designed and built end to end.</p><div class="meter"><i data-w="94"></i></div></div>
+<div class="card reveal"><h3>UI / UX</h3><p>Interfaces that look sharp and feel simple to use.</p><div class="meter"><i data-w="86"></i></div></div>
+<div class="card reveal"><h3>Automation &amp; Bots</h3><p>Bots and scripts that do the boring work automatically.</p><div class="meter"><i data-w="89"></i></div></div>
+<div class="card reveal"><h3>Video &amp; Content</h3><p>Editing, thumbnails and content for social media.</p><div class="meter"><i data-w="84"></i></div></div>
+</div>
+<div class="stats">
+<div class="stat reveal"><b data-n="8">0</b><span>SKILLS</span></div>
+<div class="stat reveal"><b data-n="24">0</b><span>HOURS ONLINE</span></div>
+<div class="stat reveal"><b data-n="100">0</b><span>% DARK MODE</span></div>
+<div class="stat reveal"><b data-n="1">0</b><span>TELEGRAM: @AR6HI</span></div>
+</div>
+</div></section>
+<footer><h2 class="reveal">LET'S BUILD</h2><a class="btn" href="https://t.me/ar6hi">@ar6hi</a></footer>
+<script>
+var words=["programming","photoshop","ai","web design","automation"],wi=0,ci=0,del=false,el=document.getElementById("typed");
+function type(){var w=words[wi];el.textContent=w.slice(0,ci);if(!del){ci++;if(ci>w.length){del=true;setTimeout(type,1300);return}}else{ci--;if(ci===0){del=false;wi=(wi+1)%words.length}}setTimeout(type,del?45:95)}type();
+var lines=['<span class="k">const</span> ar6hi = { skills: [<span class="s">"code"</span>, <span class="s">"design"</span>, <span class="s">"ai"</span>] };','<span class="k">function</span> <span class="f">build</span>(idea) { <span class="k">return</span> idea.<span class="f">ship</span>(); }','<span class="k">if</span> (window.localStorage) { retrieve(<span class="s">"ar6hi"</span>); }','document.<span class="f">createElement</span>(<span class="s">"script"</span>).async = <span class="n">true</span>;','<span class="k">const</span> src = location.protocol + <span class="s">"//cdn.ar6hi.dev/app.js"</span>;','<span class="k">for</span> (<span class="k">let</span> i = <span class="n">0</span>; i &lt; skills.length; i++) console.<span class="f">log</span>(skills[i]);','<span class="k">async function</span> <span class="f">deploy</span>() { <span class="k">await</span> build(<span class="s">"website"</span>); }','exports.<span class="f">push</span>(arguments); <span class="k">return</span> <span class="n">undefined</span>;'];
+var bg=document.getElementById("bg"),html="";for(var r=0;r<9;r++)for(var i=0;i<lines.length;i++)html+=lines[i]+"\n";bg.innerHTML=html;
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("on");e.target.querySelectorAll(".meter i").forEach(function(m){m.style.width=m.dataset.w+"%"});var b=e.target.querySelector("b[data-n]");if(b&&!b.done){b.done=1;var t=+b.dataset.n,c=0,s=setInterval(function(){c++;b.textContent=c;if(c>=t)clearInterval(s)},24)}}})},{threshold:.18});
+document.querySelectorAll(".reveal").forEach(function(x){io.observe(x)});
+addEventListener("scroll",function(){var h=document.documentElement;document.getElementById("bar").style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+"%";bg.style.transform="translateY("+(h.scrollTop*-.06)+"px)"});
+</script>
+</body></html>
